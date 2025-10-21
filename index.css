@@ -1,0 +1,145 @@
+:root {
+    --primary-color: #4CAF50;
+    --secondary-color: #D7CCC8;
+    --accent-color: #FFC107;
+    --text-color: #FFFFFF;
+    --bg-color: #121212;
+    --nav-bg: #1a1a1a;
+    --card-bg:#2196F3;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    min-width: 100vw;
+}
+body{
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.nav-title{
+    font-size: large;
+}
+.nav-link:hover{
+    background-color: rgba(255, 255, 255, 0.1);
+    color: var(--card-bg);
+}
+
+.nav-list{
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+    border: 1px none;
+
+}
+.main-nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    align-content: center;
+    flex-wrap: wrap;
+    padding: 1rem;
+    position: sticky;
+}
+.main-nav div:hover{
+    color: var(--primary-color);
+    cursor: grab;
+    transition: all 0.3s ease;
+    transform: scale(1, 1, 0.5);
+}
+.nav-link{
+    flex-shrink: 1;
+    min-width: 0;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    border: none;
+    transition: all 0.3s ease;
+    color: var(--secondary-color);
+    text-transform: uppercase;
+    font-size: 0.5rem;
+    letter-spacing: 0.5px;
+}
+link:hover{
+    color: #4CAF50;
+   
+}
+main{
+    padding-top: 2em;
+}
+.main-title{
+    padding-bottom: 1rem;
+}
+.motto{
+    font-style: italic;
+    padding: 1rem;
+}
+.main-cnt-title{
+    padding-top: 2rem;
+    padding-left: 5px;
+
+}
+.main-cnt{
+    padding-top: 2rem;
+    padding-left: 10px;
+}
+.class-img{
+    max-width: 20em;
+    float: left;
+    border-radius: 120px;
+    box-shadow: #4d4c4c -2px -2px 0.5px;
+}
+.about-image{
+   max-width: 20em;
+    border-radius: 30px;
+    padding-top: 2rem;
+    border: 1px none;
+    background-color: #121212;
+    float: left;
+    padding-right: 2rem;
+}
+.login-cnt{
+    margin: auto;
+    width: 50%;
+    height: 50%;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    flex-direction: column;
+}
+#email{
+    border-radius: 18px;
+    border: none;
+    box-shadow: 1px 2px 10px #4CAF50;
+    padding-inline: 5px;
+    max-width: 18rem;
+}
+#password{
+    border-radius: 16px;
+    border: none;
+    box-shadow: 1px 2px 10px #4CAF50;
+    padding-inline-start: 5px;
+    margin-bottom: 5px;
+    max-width: 15rem;
+}
+.login-btn{
+    max-width: 5rem;
+    background-color: #2196F3;
+    color: var(--secondary-color);
+    border-radius: 20px;
+    border: none;
+    box-shadow: 1px 2px 10px whitesmoke;
+}
+.footer{
+    display: nonE;
+    flex-direction: column; 
+}
